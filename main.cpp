@@ -1,11 +1,9 @@
 #include "catalogue.hpp"
 #include "file_storage.hpp"
 #include "population_model.hpp"
-
 #include <cmath>
 #include <filesystem>
 #include <iostream>
-#include <limits>
 #include <string>
 
 // connecting all the classes tp the menu
@@ -51,6 +49,7 @@ double askNumber(const std::string& prompt) {
     }
 }
 
+//user choice menu
 Species readSpecies(const std::string& id) {
     Species animal;
     animal.id = id;
@@ -76,6 +75,7 @@ void show(const Species& animal) {
               << ", r = " << animal.growthRate << '\n';
 }
 
+//demo records
 void addDemoRecords(Catalogue& catalogue) {
     catalogue.replaceAll({
         {"S1", "Panthera tigris", "tiger", "mammal", "EN", 2024,
