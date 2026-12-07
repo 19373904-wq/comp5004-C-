@@ -2,7 +2,7 @@
 
 #include "catalogue.hpp"
 #include <string>
-// file stprage seperate form the cataalogue
+// file stprage seperate form the catalogue
 
 class FileStorage {
 public:

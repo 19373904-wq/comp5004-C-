@@ -1,8 +1,7 @@
 #include "population_model.hpp"
-
 #include <cmath>
 
-// exponential model
+// exponential model calculation
 
 double PopulationModel::exponential(const Species& animal, int targetYear) {
     const double years = targetYear - animal.recordedYear;

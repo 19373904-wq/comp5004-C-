@@ -6,6 +6,8 @@
 
 //adding updating managing and removing records
 
+
+
 namespace {
 std::string lowerCase(std::string text) {
     std::transform(text.begin(), text.end(), text.begin(),
@@ -24,6 +26,7 @@ bool Catalogue::add(const Species& animal) {
     animals.push_back(animal);
     return true;
 }
+
 
 bool Catalogue::update(const std::string& id, const Species& replacement) {
     for (Species& animal : animals) {
@@ -61,6 +64,7 @@ const Species* Catalogue::findById(const std::string& id) const {
 
     return nullptr;
 }
+
 
 std::vector<const Species*> Catalogue::search(const std::string& text) const {
     std::vector<const Species*> matches;
